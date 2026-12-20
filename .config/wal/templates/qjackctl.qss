@@ -1,0 +1,23 @@
+qjackctlMainForm QFrame#StatusDisplayFrame {{
+  background-color: {background.darken(42)};
+  border: 1px solid {background.darken(58)};
+  border-radius: 2px;
+}}
+
+qjackctlMainForm QFrame#StatusDisplayFrame QLabel {{
+  background-color: transparent;
+  color: {foreground.darken(25)};
+}}
+
+qjackctlMainForm QFrame#StatusDisplayFrame QLabel#ServerStateTextLabel,
+qjackctlMainForm QFrame#StatusDisplayFrame QLabel#DspLoadTextLabel {{
+  color: {color6};
+}}
+
+qjackctlMainForm QFrame#StatusDisplayFrame QLabel#TimeDisplayTextLabel {{
+  color: {color4.lighten(15)};
+}}
+
+qjackctlMainForm QFrame#StatusDisplayFrame QLabel#TransportStateTextLabel {{
+  color: {color5.lighten(15)};
+}}
